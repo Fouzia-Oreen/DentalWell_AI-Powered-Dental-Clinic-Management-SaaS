@@ -1,7 +1,7 @@
 <div align="center">
 
 <p align="center">
-  <img src="YOUR_LOGO_URL" alt="DentalWell AI Logo" height="40">
+  <img src="https://res.cloudinary.com/fouziaoreen/image/upload/v1785078081/Dentalwell-logo_ydix7b.png" alt="DentalWell AI Logo" height="60">
 </p>
 
 # DentalWell AI — AI-Powered Dental Clinic Management SaaS
@@ -10,7 +10,7 @@
 
 <br>
 
-![DentalWell AI](YOUR_THUMBNAIL_URL)
+![DentalWell AI](https://res.cloudinary.com/fouziaoreen/image/upload/v1785078089/dentalwell-thumbnail_etinkt.png)
 
 </div>
 
